@@ -1,0 +1,27 @@
+# Compiled class files
+target/
+
+# Runtime data
+data/
+
+# Project specification files
+*.pdf
+*.jpeg
+*.jpg
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+src/main/java/test/
